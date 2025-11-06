@@ -28,7 +28,7 @@ if __name__ == "__main__":
             parser.get_format_instructions(), ensure_ascii=False
         )
     )
-    api_key="sk-4a1ea5b99092432e94641d777ce20505"
+    api_key="sk-*******"
     api_base="https://dashscope.aliyuncs.com/compatible-mode/v1"
     open_model="qwen3-235b-a22b"
     llm = ChatOpenAI(
